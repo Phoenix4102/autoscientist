@@ -20,7 +20,7 @@ def build_pipeline(config: ExperimentConfig):
     if config.model == "logistic":
 
         model = LogisticRegression(
-            C=config.C,
+            alpha=1.0 / config.C,
             max_iter=2000,
             random_state=42
         )
